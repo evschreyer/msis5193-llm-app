@@ -1,0 +1,6 @@
+streamlit
+langchain-ollama
+langchain-google-genai
+pdfminer.six
+docx2txt
+beautifulsoup4
