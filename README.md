@@ -1,5 +1,7 @@
 # MSIS 5193 Project 2: Web-based LLM app
 
+**Live app:** https://msis5193-llm-app.streamlit.app
+
 Streamlit app that answers a question, optionally using an uploaded document
 (txt, PDF, Word or HTML) as context. It can also build an abbreviation index
 for an article (sidebar *Mode*).
